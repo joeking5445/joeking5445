@@ -16,8 +16,8 @@ I lead product management and UX design teams, and I took a company's first AI p
 
 | Project | The customer problem | What it shows |
 | --- | --- | --- |
-| [King Fitness](https://github.com/joeking5445/gym-coach) | Fitness apps don't know what equipment you have or what to lift next | Personalization from a short onboarding, and an in-app feedback loop that turns requests into shipped changes |
-| [Meal Planner](https://github.com/joeking5445/meal-planner) | Planning dinners and writing the grocery list every week takes too long | AI that turns voice, photos and links into recipes, with a person confirming before anything saves |
+| King Fitness (code coming soon) | Fitness apps don't know what equipment you have or what to lift next | Personalization from a short onboarding, and an in-app feedback loop that turns requests into shipped changes |
+| Meal Planner (code coming soon) | Planning dinners and writing the grocery list every week takes too long | AI that turns voice, photos and links into recipes, with a person confirming before anything saves |
 | [Next Up](https://github.com/joeking5445/next-up) | Too much time spent deciding what to watch | Picks ranked by reviews and personal taste, including picks that work for two people |
 | [Little Ears](https://github.com/joeking5445/little-ears) | Bedtime stories that speak to what a toddler is going through that day | A parent-approved AI story flow, designed around trust first |
 
