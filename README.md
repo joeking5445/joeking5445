@@ -9,7 +9,7 @@ I lead product management and UX design teams, and I took a company's first AI p
 - **Customer first.** Every project here started with a real problem at home, not a technology I wanted to try.
 - **Find the "aha" moment and shorten the path to it.** The first screen should deliver value, not ask for setup.
 - **Ship small, then learn from real use.** These apps get used every week, and the backlog comes from what the people using them ask for.
-- **AI should remove work while a person stays in control.** AI drafts a recipe or suggests a workout change, and nothing saves until a person confirms it.
+- **AI should remove work while a person stays in control.** AI turns a voice note or a cookbook photo into a recipe, and nothing saves until a person confirms it.
 - **Make tradeoffs on purpose.** Each project README explains the decisions I made and what I gave up for them.
 
 ## What I've built
